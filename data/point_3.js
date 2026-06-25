@@ -1,0 +1,1 @@
+var json_point_3 = {"type":"FeatureCollection","name":"point_3","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"1149"},"geometry":{"type":"Point","coordinates":[55.788073818089934,24.032729556010789]}}]}
